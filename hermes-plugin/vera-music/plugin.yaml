@@ -1,0 +1,11 @@
+name: vera-music
+label: Vera Music
+version: "0.3.0"
+author: Vera 0.3
+description: >
+  The owner's music on the core server: a one-time snapshot of the Yandex Music collection, the likes shared by Mac and
+  phone, and the download catalog that the vera-music downloader works through. Albums and playlists are queued
+  through RPCs; the catalog is written with the downloader service stopped around it.
+requires_hermes: ">=0.23.3"
+provides_tools: []
+provides_hooks: []

@@ -1,0 +1,11 @@
+name: vera-public
+label: Vera Public
+version: "0.3.0"
+author: Vera 0.3
+description: >
+  Vera tells about herself in public: a first-person diary for a Telegram channel and her site, and ideas how to tell
+  about herself. Hermes drafts (public_draft, public_idea); the owner answers in «Дела» (case «Публичная Вера»); only
+  his «публикуй» sends a draft out — by this plugin, exactly as he saw it. Drafts are checked for the private first.
+requires_hermes: ">=0.23.3"
+provides_tools: [public_draft, public_idea, public_status]
+provides_hooks: []

@@ -1,0 +1,169 @@
+{
+  "comment": "Студия Мака (mac_studio): окружения и модели в <данные Веры>/studio — исключение из коробки по слову владельца 2026-12-03. Ставит scripts/studio-setup.sh; движок — hermes-plugin/vera-mac/hands/studio.py.",
+  "python": "питон из коробки Hermes: Vera03.app/Contents/Resources/hermes/tools/python-3.14.*/bin/python3.14",
+  "venvs": {
+    "venv": "scripts/studio/requirements-images.txt",
+    "tts-venv": "scripts/studio/requirements-voice.txt"
+  },
+  "models": [
+    {
+      "dir": "flux2-klein-4b-q8",
+      "repo": "mflux-community/flux2-klein-4b-mflux-q8",
+      "revision": "755dc213d6767d4a4eae9291dd3f6e829454177e",
+      "license": "Apache-2.0",
+      "what": "картинки: FLUX.2 klein 4B, Q8 для mflux"
+    },
+    {
+      "dir": "qwen3-tts-1.7B-Base-8bit",
+      "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+      "revision": "e7dd0585652209fa0d7783659aad4e8a324de11c",
+      "license": "Apache-2.0",
+      "what": "голос по эталону, отпечаток голоса"
+    },
+    {
+      "dir": "qwen3-tts-1.7B-VoiceDesign-8bit",
+      "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-VoiceDesign-8bit",
+      "revision": "f90d617701d9f7f4ca499291e0b57f2b3c2fd2ee",
+      "license": "Apache-2.0",
+      "what": "голос героя по описанию"
+    },
+    {
+      "dir": "depth-anything-v2-small",
+      "repo": "depth-anything/Depth-Anything-V2-Small-hf",
+      "revision": "5426e4f0f36572d16453bbda7a8389317b1bef99",
+      "license": "Apache-2.0",
+      "what": "глубина картинки для объёма в пробах (камера сквозь сцену), ~100 МБ"
+    }
+  ],
+  "antigravity": {
+    "cli": "agy",
+    "version": "1.5.25",
+    "manifest": "https://antigravity-cli-auto-updater-974169037036.us-central1.run.app/manifests/darwin_arm64.json",
+    "team_id": "EQHXZ8M8AV",
+    "where": "<данные Веры>/antigravity/bin/agy",
+    "setup": "scripts/antigravity-setup.sh",
+    "what": "художник google: Nano Banana Pro по подписке Google владельца (вход общий с приложением Antigravity); исключение из коробки по слову владельца 2026-12-06; CLI обновляет себя сам — здесь версия, что ставилась"
+  },
+  "music": [
+    {
+      "id": "infected",
+      "name": "Infected Vibes",
+      "author": "Alejandro Magaña (A. M.)",
+      "url": "https://assets.mixkit.co/music/157/157.mp3",
+      "sha256": "5670c759faa0d48e94005fed7ecf4683973d35cd3cccee4f49fd1cea42cf9a46",
+      "start": 42,
+      "bpm": 140,
+      "license": "Mixkit Stock Music Free License (https://mixkit.co/license/): видео в сети можно, автора указывать не нужно"
+    },
+    {
+      "id": "swish",
+      "name": "Swish Swed",
+      "author": "Arulo",
+      "url": "https://assets.mixkit.co/music/201/201.mp3",
+      "sha256": "e50c5d7ad1617c0bd4fcbbbf1202e4541ed681965a27a83f1bc72f1659d9f207",
+      "start": 102,
+      "bpm": 120,
+      "license": "Mixkit Stock Music Free License (https://mixkit.co/license/): видео в сети можно, автора указывать не нужно"
+    },
+    {
+      "id": "house",
+      "name": "House Vibes",
+      "author": "Alejandro Magaña (A. M.)",
+      "url": "https://assets.mixkit.co/music/129/129.mp3",
+      "sha256": "e23d98839e2aa4e4777a45a8413265faab5e4399e9d31f73f5fe9a6080be6acb",
+      "start": 72,
+      "bpm": 120,
+      "license": "Mixkit Stock Music Free License (https://mixkit.co/license/): видео в сети можно, автора указывать не нужно"
+    },
+    {
+      "id": "higher",
+      "name": "Take this Higher",
+      "author": "Michael Ramir C.",
+      "url": "https://assets.mixkit.co/music/1012/1012.mp3",
+      "sha256": "af69c3c7f5a41d7abe46121ee33eb2db6d8ad831c9277e8ec59bfcf867da772f",
+      "start": 54,
+      "bpm": 124,
+      "license": "Mixkit Stock Music Free License (https://mixkit.co/license/): видео в сети можно, автора указывать не нужно"
+    },
+    {
+      "id": "action",
+      "name": "What About Action?",
+      "author": "Diego Nava",
+      "url": "https://assets.mixkit.co/music/474/474.mp3",
+      "sha256": "4bcd99a13f3d71c6d356c2459f6f585f0d3f91ca8912aeef81ac626b8c8e3133",
+      "start": 66,
+      "bpm": 121,
+      "license": "Mixkit Stock Music Free License (https://mixkit.co/license/): видео в сети можно, автора указывать не нужно"
+    },
+    {
+      "id": "fest",
+      "name": "Techno Fest Vibes",
+      "author": "Alejandro Magaña (A. M.)",
+      "url": "https://assets.mixkit.co/music/124/124.mp3",
+      "sha256": "8b194d167ca8ae4eb45f8c20ea753eabc7d5175f64666ac22b5813facb2d9e40",
+      "start": 18,
+      "bpm": 126,
+      "license": "Mixkit Stock Music Free License (https://mixkit.co/license/): видео в сети можно, автора указывать не нужно"
+    },
+    {
+      "id": "goa",
+      "name": "Goa Trance Mantra",
+      "author": "Alejandro Magaña (A. M.)",
+      "url": "https://assets.mixkit.co/music/137/137.mp3",
+      "sha256": "73623b63befb132eba2d7ba7c556ecc0f4f313aa30552fbcde4518d41442f156",
+      "start": 60,
+      "bpm": 138,
+      "license": "Mixkit Stock Music Free License (https://mixkit.co/license/): видео в сети можно, автора указывать не нужно"
+    },
+    {
+      "id": "forest",
+      "name": "Rising Forest",
+      "author": "Diego Nava",
+      "url": "https://assets.mixkit.co/music/471/471.mp3",
+      "sha256": "4c2ebb1c5e7e9271eceb11ea13c7dbea64f207daefcc6cc12040b5f32f0cff1a",
+      "start": 0,
+      "bpm": 124,
+      "license": "Mixkit Stock Music Free License (https://mixkit.co/license/): видео в сети можно, автора указывать не нужно"
+    },
+    {
+      "id": "loner",
+      "name": "Loner",
+      "author": "Arulo",
+      "url": "https://assets.mixkit.co/music/199/199.mp3",
+      "sha256": "b963a65aeae1a00cf2dc8650c022526fe290d08008e48cb28f66043f138e8690",
+      "start": 18,
+      "bpm": 118,
+      "license": "Mixkit Stock Music Free License (https://mixkit.co/license/): видео в сети можно, автора указывать не нужно"
+    },
+    {
+      "id": "gear",
+      "name": "Gear",
+      "author": "Andrew Ev",
+      "url": "https://assets.mixkit.co/music/180/180.mp3",
+      "sha256": "ca98345f45b8703dd7713d0ac3ef330c3760922c8e7c1f8cae1deb950be603f5",
+      "start": 0,
+      "bpm": 124,
+      "license": "Mixkit Stock Music Free License (https://mixkit.co/license/): видео в сети можно, автора указывать не нужно"
+    },
+    {
+      "id": "hard",
+      "name": "Hard Techno",
+      "author": "Arulo",
+      "url": "https://assets.mixkit.co/music/197/197.mp3",
+      "sha256": "a9d5dad25a254bf766d0bed97bfc3c26568abfaf2c6f0566195fe831b4656ef4",
+      "start": 42,
+      "bpm": 120,
+      "license": "Mixkit Stock Music Free License (https://mixkit.co/license/): видео в сети можно, автора указывать не нужно"
+    },
+    {
+      "id": "minimal",
+      "name": "Minimal Techno 01",
+      "author": "Alejandro Magaña (A. M.)",
+      "url": "https://assets.mixkit.co/music/162/162.mp3",
+      "sha256": "ba1c747e0e1ade47d474f3407985c74cac4671bf3e21805c25c2f8545ac74c2a",
+      "start": 84,
+      "bpm": 128,
+      "license": "Mixkit Stock Music Free License (https://mixkit.co/license/): видео в сети можно, автора указывать не нужно"
+    }
+  ]
+}

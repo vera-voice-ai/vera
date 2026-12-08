@@ -1,0 +1,11 @@
+name: vera-show
+label: Vera Show
+version: "0.3.0"
+author: Vera 0.3
+description: >
+  Vera shows the owner a file right now — a picture, a frame, a draft, a screenshot — in his Telegram chat with her
+  bot, in the middle of a turn: attachments of a reply reach him only when the turn ends, and long work should be
+  shown step by step. Only to the owner (the first of TELEGRAM_ALLOWED_USERS), only working files, never secrets.
+requires_hermes: ">=0.23.3"
+provides_tools: [show_owner]
+provides_hooks: []

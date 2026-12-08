@@ -1,0 +1,15 @@
+name: vera-mac
+label: Vera Mac
+version: "0.3.0"
+author: Vera 0.3
+description: >
+  The owner's Mac as Hermes' hands (Vera.app does the work there, through its own connection to the gateway).
+  mac_browser — Vera's browser window: Hermes' browser tools work in it (browser.cdp_url → 127.0.0.1:9333), the owner
+  sees the pages and does what is his (a CAPTCHA, the final «Отправить»). mac_video — the owner's recordings cut into
+  vertical shorts with word captions on the Mac (its speech recognition and ffmpeg); Hermes picks the phrases.
+  mac_studio — short videos drawn and voiced on the Mac from Hermes' project (heroes with a lasting look and voice,
+  FLUX.2 klein, Qwen3-TTS, ffmpeg); the bundled skill vera-mac:studio says how to write one.
+  mac_control — the Mac itself: its sound, screen, lock, sleep, media keys, brightness, backlight, theme, apps.
+requires_hermes: ">=0.23.3"
+provides_tools: [mac_browser, mac_video, mac_studio, mac_control]
+provides_hooks: [pre_tool_call]

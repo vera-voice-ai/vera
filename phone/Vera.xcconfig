@@ -1,0 +1,13 @@
+// Сборочные настройки iPhone-приложения (оба таргета). Личные значения владельца — в Local.xcconfig рядом:
+// его нет в git, образец — Local.example.xcconfig. Скрипты (phone-deploy.sh, phone-music.sh…) читают его же.
+
+// Префикс идентификаторов: приложение — $(VERA_BUNDLE_PREFIX).phone, расширение — ….phone.widgets.
+// С бесплатным аккаунтом Apple идентификатор должен быть своим у каждого — поменяй префикс в Local.xcconfig.
+VERA_BUNDLE_PREFIX = space.vera.v03
+// Команда подписи (Team ID из Xcode → Settings → Accounts). Пусто — Xcode попросит выбрать.
+DEVELOPMENT_TEAM =
+// Адрес ядра Веры на сервере (шлюз Hermes за Cloudflare Access, docs/core-on-server.md), без схемы: core.example.com.
+// Пусто — адрес вводится в «Настройки → Ядро на сервере».
+VERA_CORE_HOST =
+
+#include? "Local.xcconfig"

@@ -1,0 +1,7 @@
+// SpeexDSP 1.2.1 (Xiph.org, BSD — ../COPYING): the echo canceller (MDF) and the preprocessor that suppresses the echo
+// it leaves, built in float with KISS FFT. Only these of the library (scripts/vendor-speexdsp.sh).
+module CSpeex {
+    header "speex/speex_echo.h"
+    header "speex/speex_preprocess.h"
+    export *
+}

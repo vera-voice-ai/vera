@@ -1,0 +1,29 @@
+#!/usr/bin/python3 -I
+"""Forced command of the Mac key «vera-mac-music» (Vera 0.3, scripts/music-pull.sh): the Mac may only READ the
+music conveyor — the finished files in buffer/ (and have each removed after it arrived: --remove-source-files) and
+the catalog. Nothing else: no shell, no writes, no other paths. Accepts both rsync and openrsync (macOS)."""
+import os, re, shlex, sys
+ROOT = "/home/vera/vera-data/music"
+OPTS = {"-r", "-t", "-l", "-v", "--dirs", "--list-only", "--remove-source-files", "--recursive", "--times"}
+PATHS = {"buffer/", "buffer", "каталог.json"}
+try:
+    cmd = shlex.split(os.environ.get("SSH_ORIGINAL_COMMAND", ""))
+except ValueError:
+    cmd = []
+def refuse(why):
+    sys.stderr.write("vera-music-rsync: refused (%s)\n" % why); sys.exit(1)
+if cmd[:3] != ["rsync", "--server", "--sender"]:
+    refuse("only reading")
+rest = cmd[3:]
+if "." not in rest:
+    refuse("no source")
+i = rest.index(".")
+opts, paths = rest[:i], rest[i + 1:]
+for o in opts:
+    if o in OPTS or re.fullmatch(r"--timeout=\d+", o) or re.fullmatch(r"-[rtlvde.iLsfxCIu]+", o):
+        continue
+    refuse("option " + o)
+if not paths or any(p not in PATHS for p in paths):
+    refuse("path")
+os.chdir(ROOT)
+os.execv("/usr/bin/rsync", cmd)

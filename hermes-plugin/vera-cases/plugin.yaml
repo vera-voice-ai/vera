@@ -1,0 +1,12 @@
+name: vera-cases
+label: Vera Cases
+version: "0.3.0"
+author: Vera 0.3
+description: >
+  «Дела» — the owner's inbox on Vera's board. Each case (a Hermes cron's project like the scout, Vera's own development)
+  is a folder in Vera's data: cases/<id>/state.json written by its executor (what it is, a few numbers, a short list,
+  what waits for the owner and the answers offered); the owner's button presses are appended to answers.jsonl, which
+  the executor reads. Mechanics only: nothing here decides what an answer means.
+requires_hermes: ">=0.23.3"
+provides_tools: []
+provides_hooks: [pre_llm_call]
